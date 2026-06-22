@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build output
+frontend/dist/
+
+# Environment variables (keep .env.example)
+.env
+.env.local
+.env.*.local
+
+# SQLite database files (generated at runtime)
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# Downloaded dataset (regenerate via `node dataset/download_dataset.js`)
+dataset/queries.csv
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Misc
+*.pid
+*.seed
+coverage/
